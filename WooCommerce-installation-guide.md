@@ -11,19 +11,33 @@ To set up and configure WooCommerce plugin for your Paxful payments, follow thes
 
 
 **2. Install Paxful Payments for WooCommerce plugin:**
+
 2.1 Launch Wordpress and go to Plugins → Add New.
+
 2.2 Find Paxful Payments for WooCommerce in the list of available plugins and click Install Now.
 
+
 **3. Configure Paxful Payments for WooCommerce plugin**
-3.1 Launch Wordpress and go to WooCommerce → Settings → Payments. 3.2 Under Payment Methods, find Paxful and click Manage.
+
+3.1 Launch Wordpress and go to WooCommerce → Settings → Payments.
+
+3.2 Under Payment Methods, find Paxful and click Manage.
+
 3.3 Setup Merchant properties such as Merchant Id, API key, Secret key, Event Callback URL, Redirect URL and click Save Changes.
    
+
 **Note:** Merchant Id and API key can be found in your Merchant Dashboard in the Customization Panel.
 A secret key is created and displayed once after the creation of the merchant in **Account → Settings → Developer**. Save this key for future reference.
   
+
 The Event Callback URL and Redirect URL are generated automatically. You can copy them from plugin settings to your Merchant dashboard in Callbacks Customization Panel.
 
+
 **4. Select the Currency for payment:**
+
 4.1 Launch wordpress and go to **WooCommerce → Settings → General → Currency**.
+
 4.2 Select Bitcoin from the list of available currencies and click **Save changes**.
+
+
 You are all set to start accepting payments via Pay with Paxful.
