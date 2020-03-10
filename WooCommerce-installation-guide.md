@@ -10,6 +10,7 @@ To set up and configure WooCommerce plugin for your Paxful payments, follow thes
 1.2 Find WooCommerce in the list of available plugins and click Install Now.
 
 
+
 **2. Install Paxful Payments for WooCommerce plugin:**
 
 2.1 Launch Wordpress and go to Plugins → Add New.
