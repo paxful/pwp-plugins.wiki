@@ -8,6 +8,7 @@ To set up and configure Magento2 plugin for your Paxful payments, follow these s
 2. Go to Magento2 root folder and enter the following commands to enable the module:
 
 `php bin/magento module:enable Paxful_Payments --clear-static-content`
+
 `php bin/magento cache:clean`
 
 3. Delete content from _/generated_ directory.
