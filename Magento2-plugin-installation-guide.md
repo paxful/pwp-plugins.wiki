@@ -21,16 +21,16 @@ To set up and configure Magento2 plugin for your Paxful payments, follow these s
 
 4.3. Setup Merchant properties such as Merchant Id, API key, API secret, Bitcoin address  and click **Save Config**.
 
-![](https://github.com/paxful/pwp-plugins/raw/master/pwp-woocommerce/manual_images/pwp_magento2_manual%2001.png)
+![](https://github.com/paxful/pwp-plugins/blob/master/pwp-woocommerce/manual_images/pwp_magento2_manual_01.png)
 
 **Note:** Merchant Id and API key can be found in your Merchant Dashboard in the Customization Panel.
 
-![](https://github.com/paxful/pwp-plugins/raw/master/pwp-woocommerce/manual_images/pwp_magento2_manual%2002.png)
+![](https://github.com/paxful/pwp-plugins/blob/master/pwp-woocommerce/manual_images/pwp_magento2_manual%2002.png)
 
 API secret is created and displayed once after the creation of the merchant in **Account** → **Settings** → **Developer**. Save this key for future reference.
 
-![](https://github.com/paxful/pwp-plugins/raw/master/pwp-woocommerce/manual_images/pwp_magento2_manual%2003.png)
+![](https://github.com/paxful/pwp-plugins/blob/master/pwp-woocommerce/manual_images/pwp_magento2_manual%2003.png)
 
 Bitcoin address is displayed in **Wallet** page.
 
-![](https://github.com/paxful/pwp-plugins/raw/master/pwp-woocommerce/manual_images/pwp_magento2_manual%2004.png)
+![](https://github.com/paxful/pwp-plugins/blob/master/pwp-woocommerce/manual_images/pwp_magento2_manual%2004.png)
